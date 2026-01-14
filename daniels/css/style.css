@@ -1,0 +1,828 @@
+/* navbar start */
+
+ul
+{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+a 
+{
+    text-decoration: none;
+}
+nav
+{
+    z-index: 9999;
+    background-color: rgba(rgb(218, 209, 209), rgb(194, 200, 194), rgb(214, 214, 218), .5);
+}
+nav .container .my-logo
+{
+    color: rgb(1, 1, 1);
+    font-family: Montserrat, sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 26px;
+}
+nav .container button
+{
+    color: white;
+}
+nav .container button span 
+{
+    color: white;
+}
+.navbar-nav 
+{
+    justify-content: center;
+    align-items: center;
+}
+.nav-link 
+{
+    color: black;
+    position: relative;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+}
+.nav-link.active {
+    color: black;
+}
+.nav-link::after{
+    content: "";
+    width: 0;
+    height: 3px;
+    position: absolute;
+    bottom: 0;
+    left: 8px;
+    background-color: white;
+    transition: all .5s;
+}
+.nav-link.active::after{
+    width: 70%;
+}
+
+/* navbar end */
+
+/* home start */
+
+header
+{
+    background-image:  linear-gradient(rgba(0 , 0 , 0 , .4) , rgba(0 , 0 , 0 ,.4)) , url("/images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+header .container-fluid
+{
+    text-align: center;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);}
+header .container-fluid span
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 50px;
+    font-weight: 800;
+    line-height: 55px;
+}
+header .container-fluid h1
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 60px;
+    font-weight: 200;
+    line-height: 72px;
+}
+header .container-fluid h1 span
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 72px;
+}
+header .container-fluid .icons 
+{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    border-radius: 50%;
+    text-align: center;
+}
+header .container-fluid .icons .ico-circle
+{
+    border-radius: 50%;
+    height: 25px;
+    width: 25px;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    align-items: center;
+    text-align: center;
+}
+header .container-fluid .icons .ico-circle i 
+{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+    text-align: center;
+}
+
+
+
+/* home end */
+
+
+/* about start */
+
+
+.about .container .row .col-md-5 .about-img 
+{
+    width: 90%;
+    padding-left: 30px;
+    position: relative;
+}
+.about .container .row .col-md-5 .about-img::after 
+{
+    content: "";
+    background-image: url(/images/dots.png);
+    width: 80%;
+    height: 80%;
+    position: absolute;
+    left: 0;
+    bottom: -30px;
+    z-index: -1;
+}
+.about .container .row .col-md-7 .content h2 
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 33px;
+}
+.about .container .row .col-md-7 .content p 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+}
+.about .container .row .col-md-7 .content .my-p 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.about .container .row .col-md-7 .content p b 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #748182;
+}
+.about .container .row .col-md-7 .content .progress 
+{
+    display: flex;
+    height: 20px;
+    overflow: hidden;
+    font-family: Montserrat, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 14px;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+    border-radius: 6px;
+}
+.about .container .row .col-md-7 .content .progress .hero 
+{
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    text-align: center;
+    background-color: black;
+}
+.about .container .row .col-md-7 .content .progress .hero span.left 
+{
+    position: absolute;
+    left: 10px;
+}
+.about .container .row .col-md-7 .content .progress .hero span.right 
+{
+    position: absolute;
+    right: 10px;
+}
+.about .container .row .col-md-7 .content .buttons 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 19px;
+}
+.about .container .row .col-md-7 .content .buttons .btn-1 
+{
+    background-color: black;
+    color: white;
+    padding: 10px 30px 10px 30px;
+}
+.about .container .row .col-md-7 .content .buttons .btn-1:hover 
+{
+    background-color: white;
+    color: black;
+    border: 2px black solid;
+    transition: .5s;
+}
+.about .container .row .col-md-7 .content .buttons .btn-2 
+{
+    background-color: white;
+    color: black;
+    padding: 10px 30px 10px 30px;
+    border: 2px black solid;
+}
+.about .container .row .col-md-7 .content .buttons .btn-2:hover 
+{
+    background-color: black;
+    color: white;
+    transition: .5s;
+}
+
+
+/* about end */
+
+
+/* services start */
+
+
+.services 
+{
+    background-color: #F7F7F7;
+    z-index: 2;
+}
+.services .container h2 
+{
+    text-align: center;
+    font-family: Montserrat, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 44px;
+    position: relative;
+    z-index: 1;
+}
+.services .container h2::after 
+{
+    content: "";
+    background-image: url(/images/dots.png);
+    width: 16%;
+    height: 50%;
+    position: absolute;
+    left: 547px;
+    bottom: -3px;
+    z-index: -1;
+}
+.services .container .row .col-md-4 .cards .icon 
+{
+    text-align: center;
+    border-radius: 50%;
+}
+.services .container .row .col-md-4 .cards .icon .ico-circle
+{
+    background-color: rgb(238, 238, 238);
+    border-radius: 50%;
+}
+.services .container .row .col-md-4 .cards:hover .ico-circle
+{
+    background-color: black;
+    color: white;
+}
+.services .container .row .col-md-4 .cards .icon h3 
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 20px;
+}
+.services .container .row .col-md-4 .cards .content 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+
+/* services end */
+
+
+/* works start */
+
+
+.works
+{
+    z-index: 2;
+}
+.works .container .row .title h2 
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 44px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+.works .container .row .title h2::after 
+{
+    content: "";
+    background-image: url(/images/dots.png);
+    width: 16%;
+    height: 60%;
+    position: absolute;
+    left: 547px;
+    bottom: -3px;
+    z-index: -1;
+}
+.works .container .row .tabs 
+{
+    text-align: center;
+}
+.works .container .row .tabs span 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.works .container .row .tabs span.active 
+{
+    position: relative;
+}
+.works .container .row .tabs span.active::before
+{
+    content: "";
+    background-color: black;
+    width: 18px;
+    height: 2px;
+    position: absolute;
+    left: 2px;
+    bottom: -3px;
+}
+.works .container .row .gallery .col-md-4 .image 
+{
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.works .container .row .gallery .col-md-4 .image .overlay 
+{
+    background: rgba(255, 255, 255, 0.95);
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    left: 5px;
+    bottom: 5px;
+    opacity: 0;
+    transition: .5s;
+    z-index: 2;
+    transform: translateY(10px);
+    text-align: center;
+}
+.works .container .row .gallery .col-md-4 .image:hover .overlay
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info h6 
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 13px;
+    text-align: center;
+    position: relative;
+    transform: translateY(-15px);
+    transition: .5s;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons 
+{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: center;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons .icon 
+{
+    background-color: black;
+    border-radius: 50%;
+    transition: .5s;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons .icon:hover 
+{
+    background-color: white;
+    border: 1px black solid;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons .icon a 
+{
+    color: white;
+    text-align: center;
+    transition: .5s;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons .icon:hover a 
+{
+    color: black;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons .icon-link 
+{
+    background-color: black;
+    border-radius: 50%;
+    transition: .5s;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons .icon-link:hover 
+{
+    background-color: white;
+    border: 1px black solid;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons .icon-link a 
+{
+    color: white;
+    text-align: center;
+    transition: .5s;
+}
+.works .container .row .gallery .col-md-4 .image .overlay .info .icons .icon-link:hover a 
+{
+    background-color: white;
+    color: black;
+}
+.works .container .row .gallery .col-md-4 .image:hover .h6,.icons 
+{
+    transform: translateY(0);
+}
+
+
+/* works end */
+
+
+/* clients start */
+
+
+.clients 
+{
+    background-color: #F7F7F7;
+    z-index: 2;
+}
+.clients .container .title h2 
+{
+    text-align: center;
+    font-family: Montserrat, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 44px;
+    position: relative;
+    z-index: 1;
+}
+.clients .container .title h2::after 
+{
+    content: "";
+    background-image: url(/images/dots.png);
+    width: 22%;
+    height: 50%;
+    position: absolute;
+    left: 510px;
+    bottom: -3px;
+    z-index: -1;
+}
+.clients .container .test .carousel 
+{
+    text-align: center;
+}
+.clients .container .test .carousel .carousel-indicators 
+{
+    transform: translateY(50px);
+}
+.clients .container .test .carousel .carousel-indicators button 
+{
+    background-color: #748182;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.clients .container .test .carousel .carousel-inner .carousel-item .image img 
+{
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+}
+.clients .container .test .carousel .carousel-inner .carousel-item p 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.clients .container .test .carousel .carousel-inner .carousel-item h6 
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 18px;
+}
+.clients .container .test .carousel .carousel-inner .carousel-item span 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 17px;
+    margin-bottom: 30px;
+}
+
+
+/* clients end */
+
+
+/* numbers start */
+
+
+.numbers 
+{
+    background-color: white;
+}
+.numbers .container .row .col-md-3 .item 
+{
+    text-align: center;
+}
+.numbers .container .row .col-md-3 .item .icon i 
+{
+    font-size: 30px;
+}
+.numbers .container .row .col-md-3 .item h3 
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 33px;
+}
+.numbers .container .row .col-md-3 .item p 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+
+/* numbers end */
+
+
+/* team start */
+
+
+.team
+{
+    background-color: #F7F7F7;
+    z-index: 2;
+}
+.team .container .row .title h2 
+{
+    text-align: center;
+    font-family: Montserrat, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 44px;
+    z-index: 1;
+    position: relative;
+}
+.team .container .row .title h2::after 
+{
+    content: "";
+    background-image: url(/images/dots.png);
+    width: 17%;
+    height: 60%;
+    position: absolute;
+    left: 536px;
+    bottom: -3px;
+    z-index: -1;
+}
+.team .container .row .blog .container .row .col-sm-6 .item 
+{
+    background-color: #5B5B5B;
+    margin-bottom: 10px;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .image 
+{
+    overflow: hidden;
+    position: relative;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .image img 
+{
+    width: 100%;
+    transition: all .4s ease 0s;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .image:hover img 
+{
+    transform: scale(1.2);
+}
+.team .container .row .blog .container .row .col-sm-6 .item .image .social 
+{
+    background:  rgba(255, 255, 255, 0.95);
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    left: 5px;
+    bottom: 5px;
+    opacity: 0;
+    transition: .5s;
+    z-index: 2;
+    transform: rotateY(180deg) scale(.5 , .5);
+    text-align: center;
+    inset: 5px;
+}
+.team .container .row .blog .container .row .col-sm-6 .item:hover .social 
+{
+    opacity: 1;
+    transform: rotateY(0deg) scale(1 , 1);
+    cursor: pointer;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .image .social ul 
+{
+    text-align: center;
+    position: relative;
+    top: 175px;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .image .social ul li a 
+{
+    border: 1px black solid;
+    color: white;
+    background-color: black;
+    display: block;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-align: center;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .image .social ul li a:hover 
+{
+    background-color: white;
+    color: black;
+    border: 1px black solid;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .text 
+{
+    background-color: #5B5B5B;
+    border-radius: 50%;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .text h3 
+{
+    color: white;
+    font-family: Montserrat, sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 28px;
+    text-align: center;
+}
+.team .container .row .blog .container .row .col-sm-6 .item .text h4 
+{
+    color: white;
+    font-family: Montserrat, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 22px;
+    text-align: center;
+    padding-top: 0;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+
+
+/* team end */
+
+
+/* contact start */
+
+
+.contact 
+{
+    background-color: white;
+    z-index: 2;
+}
+.contact .container .row .title h2 
+{
+    text-align: center;
+    font-family: Montserrat, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 44px;
+    z-index: 1;
+    position: relative;
+}
+.contact .container .row .title h2::after 
+{
+    content: "";
+    background-image: url(/images/dots.png);
+    width: 20%;
+    height: 60%;
+    position: absolute;
+    left: 524px;
+    bottom: -3px;
+    z-index: -1;
+}
+.contact .container .row .info .row .col-md-4 .item 
+{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.contact .container .row .info .row .col-md-4 .item .icon 
+{
+    margin-bottom: 15px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #f7f7f7;
+}
+.contact .container .row .info .row .col-md-4 .item:hover .icon 
+{
+    background-color: black;
+    color: white;
+}
+.contact .container .row .info .row .col-md-4 .item .icon i 
+{
+    font-size: 25px;
+}
+.contact .container .row .info .row .col-md-4 .item h6 
+{
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18px;
+}
+.contact .container .row .info .row .col-md-4 .item p 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.contact .container .row .info .form .controls .row .col-md-6 
+{
+    padding: 0 80px;
+}
+.contact .container .row .info .form .controls .row .col-md-6 .form-control 
+{
+    background-color: #f4f4f4;
+    width: 100%;
+}
+.contact .container .row .info .form .controls .row .col-md-12 
+{
+    padding: 5px 80px;
+}
+.contact .container .row .info .form .controls .row textarea 
+{
+    background-color: #f4f4f4;
+    height: 160px;
+    max-height: 160px;
+    max-width: 100%;
+    padding: 10px;
+}
+.contact .container .row .info .form .controls button
+{
+    background-color: black;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 5px;
+    margin-left: 70px;
+    margin-top: 10px;
+}
+.contact .container .row .info .form .controls button:hover 
+{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+
+/* contact end */
+
+
+/* footer start */
+
+
+footer 
+{
+    background-color: #1c1c1c;
+    padding: 30px;
+    text-align: center;
+}
+footer .container small 
+{
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 21px;
+    word-spacing: 2px;
+}
+
+
+/* footer end */
